@@ -1,0 +1,67 @@
+========================================================================
+MAHJONG TOURNAMENT MATCH SCHEDULE
+========================================================================
+Number of players       : 8
+Appearances per player  : 4
+Players per match       : 4
+Total matches           : 8
+Random seed             : 2026
+
+------------------------------------------------------------------------
+MATCH SCHEDULE
+------------------------------------------------------------------------
+Match 01: Alice | Bob | Charlie | David
+Match 02: Emma | Frank | Grace | Henry
+Match 03: Alice | Bob | Emma | Frank
+Match 04: Charlie | David | Grace | Henry
+Match 05: Alice | Charlie | Emma | Grace
+Match 06: Bob | David | Frank | Henry
+Match 07: Alice | David | Frank | Grace
+Match 08: Bob | Charlie | Emma | Henry
+
+------------------------------------------------------------------------
+PLAYER APPEARANCE SUMMARY
+------------------------------------------------------------------------
+Alice: 4 appearances (Matches: 1, 3, 5, 7)
+Bob: 4 appearances (Matches: 1, 3, 6, 8)
+Charlie: 4 appearances (Matches: 1, 4, 5, 8)
+David: 4 appearances (Matches: 1, 4, 6, 7)
+Emma: 4 appearances (Matches: 2, 3, 5, 8)
+Frank: 4 appearances (Matches: 2, 3, 6, 7)
+Grace: 4 appearances (Matches: 2, 4, 5, 7)
+Henry: 4 appearances (Matches: 2, 4, 6, 8)
+
+------------------------------------------------------------------------
+PAIRING SUMMARY
+------------------------------------------------------------------------
+Alice + Bob: 2 time(s)
+Alice + Charlie: 2 time(s)
+Alice + David: 2 time(s)
+Alice + Emma: 2 time(s)
+Alice + Frank: 2 time(s)
+Alice + Grace: 2 time(s)
+Bob + Charlie: 2 time(s)
+Bob + David: 2 time(s)
+Bob + Emma: 2 time(s)
+Bob + Frank: 2 time(s)
+Bob + Henry: 2 time(s)
+Charlie + David: 2 time(s)
+Charlie + Emma: 2 time(s)
+Charlie + Grace: 2 time(s)
+Charlie + Henry: 2 time(s)
+David + Frank: 2 time(s)
+David + Grace: 2 time(s)
+David + Henry: 2 time(s)
+Emma + Frank: 2 time(s)
+Emma + Grace: 2 time(s)
+Emma + Henry: 2 time(s)
+Frank + Grace: 2 time(s)
+Frank + Henry: 2 time(s)
+Grace + Henry: 2 time(s)
+
+------------------------------------------------------------------------
+VALIDATION
+------------------------------------------------------------------------
+Result: VALID
+No errors or warnings were found.
+========================================================================
