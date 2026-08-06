@@ -1,7 +1,8 @@
 # Mahjong Tournament Match Scheduler
 
-A command-line and desktop application for creating balanced four-player
-Mahjong tournament schedules.
+A command-line and desktop application for creating balanced four-player Mahjong tournament schedules.
+
+Built with the hope of one day organizing Mahjong tournaments myself. I wanted a tool that could generate fair match schedules for a group of friends during playtesting, so I decided to build one.
 
 ## Table of Contents
 
